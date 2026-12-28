@@ -30,9 +30,9 @@ const features = [
       "Adjust component values and write Arduino-compatible code without leaving your circuit workspace.",
   },
   {
-    title: "AI Tools",
+    title: "Guided Lessons",
     description:
-      "Built-in AI for personalized lessons, live circuit debugging, and step-by-step build help.",
+      "A built-in curriculum that walks you from your first circuit up through ESP32 projects.",
   },
 ];
 
@@ -51,12 +51,7 @@ const faqs = [
   {
     question: "Do I need any electronics experience?",
     answer:
-      "No — CircuitPop is built for beginners. Real components, visual wiring, and the built-in AI assistant guide you through every circuit.",
-  },
-  {
-    question: "How does the AI assistant work?",
-    answer:
-      "Chat with it right inside the app for personalized lessons, live circuit debugging, and step-by-step build help whenever you're stuck.",
+      "No — CircuitPop is built for beginners. Real components, visual wiring, and a built-in guided curriculum walk you through every circuit.",
   },
   {
     question: "Can I use CircuitPop on more than one device?",
@@ -98,9 +93,6 @@ export default function Home() {
             <div className="mb-3 flex flex-wrap gap-2">
               <span className="inline-flex rounded-full border border-yellow-400/35 bg-yellow-400/10 px-4 py-2 text-sm font-black text-yellow-300">
                 Learn circuits by building them.
-              </span>
-              <span className="inline-flex items-center gap-1.5 rounded-full border border-yellow-400/35 bg-yellow-400/10 px-4 py-2 text-sm font-black text-yellow-300">
-                ⚡ AI Integrations built in
               </span>
             </div>
             <h1 className="text-3xl font-black leading-[0.95] tracking-tight sm:text-4xl md:text-5xl lg:text-6xl">
@@ -212,49 +204,6 @@ export default function Home() {
             <p className="text-sm font-black uppercase tracking-[0.22em] text-yellow-400">Microcontroller ready</p>
             <h2 className="mt-3 text-2xl font-black tracking-tight sm:text-3xl md:text-4xl">Go from basic circuits to ESP32 projects.</h2>
             <p className="mt-3 text-lg leading-7 text-zinc-400">See wiring and Arduino-compatible code side by side, connecting hardware logic to software in one workspace.</p>
-          </div>
-        </div>
-      </section>
-
-      <section id="ai-assistant" className="border-y border-yellow-400/15 bg-zinc-950 px-4 py-10 sm:px-6 sm:py-14 lg:px-8">
-        <div className="mx-auto grid max-w-7xl items-center gap-8 lg:grid-cols-[0.95fr_1.05fr] lg:items-center">
-          <div>
-            <p className="text-sm font-black uppercase tracking-[0.22em] text-yellow-400">AI-powered learning</p>
-            <h2 className="mt-3 text-2xl font-black tracking-tight sm:text-3xl md:text-4xl">Never get stuck — your AI assistant is built in.</h2>
-            <p className="mt-3 text-lg leading-7 text-zinc-400">Chat with CircuitPop's AI assistant right inside the workspace for personalized lessons, live circuit debugging, and step-by-step build help whenever you're stuck.</p>
-            <div className="mt-5 grid gap-3 sm:grid-cols-2">
-              <div className="rounded-2xl border border-yellow-400/15 bg-black p-4">
-                <h3 className="text-lg font-black">AI Lessons</h3>
-                <p className="mt-1 leading-6 text-zinc-400">Personalized, guided lessons that adapt to what you're building.</p>
-              </div>
-              <div className="rounded-2xl border border-yellow-400/15 bg-black p-4">
-                <h3 className="text-lg font-black">Chat Anytime</h3>
-                <p className="mt-1 leading-6 text-zinc-400">Ask questions in plain English and get answers without leaving the canvas.</p>
-              </div>
-              <div className="rounded-2xl border border-yellow-400/15 bg-black p-4">
-                <h3 className="text-lg font-black">Circuit Debugging</h3>
-                <p className="mt-1 leading-6 text-zinc-400">The AI spots wiring mistakes and explains what's wrong and why.</p>
-              </div>
-              <div className="rounded-2xl border border-yellow-400/15 bg-black p-4">
-                <h3 className="text-lg font-black">Build Help</h3>
-                <p className="mt-1 leading-6 text-zinc-400">Get suggestions for parts, connections, and next steps as you go.</p>
-              </div>
-            </div>
-          </div>
-          <div className="overflow-hidden rounded-[2rem] border border-yellow-400/25 bg-zinc-900 p-2 shadow-2xl shadow-yellow-950/20">
-            <p className="mb-2 px-2 pt-1 text-sm font-black uppercase tracking-[0.22em] text-yellow-400">AI Assistant Demo</p>
-            <video
-              autoPlay
-              loop
-              muted
-              playsInline
-              preload="metadata"
-              poster="/ai-assistant-demo-poster.jpg"
-              aria-label="CircuitPop AI assistant demo showing chat, lessons, and debugging help"
-              className="w-full rounded-[1.55rem] object-cover"
-            >
-              <source src="/ai-assistant-demo.mp4" type="video/mp4" />
-            </video>
           </div>
         </div>
       </section>
